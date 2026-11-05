@@ -183,7 +183,7 @@ The Edge Intelligent Systems (EIS) Lab investigates how intelligent systems can 
 - International Conference on Machine Learning and Applications, 2021
 
 
-# 🏋️ Life
+# 🏋️ Life {#life}
 
 CrossFit is my life. I hold a CrossFit Level 1 (L1) certificate. Check out my [CrossFit athlete profile](https://games.crossfit.com/athlete/2234672).
 
