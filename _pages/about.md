@@ -150,9 +150,9 @@ The Edge Intelligent Systems (EIS) Lab investigates how intelligent systems can 
 | Course | Title | Terms |
 |--------|-------|-------|
 | CSI 3660 | System Administration | Fall 21–23 |
-| CSI 3680 | Script Programming | Fall 23–25 |
+| CSI 3680 | Script Programming | Fall 23–26 |
 | CSI 4380 | Game Programming | Winter 22–25 |
-| CSI 4110 / 5110 | Foundations of Edge AI | Fall 24, Fall 25, Winter 26 |
+| CSI 4110 / 5110 | Foundations of Edge AI | Fall 24, Fall 25, Winter 26, Fall 26 |
 | CSI 5610 | Advanced Data Structures & Algorithms | Winter 25 |
 
 
@@ -181,4 +181,9 @@ The Edge Intelligent Systems (EIS) Lab investigates how intelligent systems can 
 - International Conference on Intelligent Environments, 2023-24
 - IEEE International Conference on Distributed Computing Systems (ICDCS), 2022-23
 - International Conference on Machine Learning and Applications, 2021
+
+
+# 🏋️ Life
+
+CrossFit is my life. I hold a CrossFit Level 1 (L1) certificate. Check out my [CrossFit athlete profile](https://games.crossfit.com/athlete/2234672).
 
