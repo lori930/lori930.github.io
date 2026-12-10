@@ -185,5 +185,5 @@ The Edge Intelligent Systems (EIS) Lab investigates how intelligent systems can 
 
 # 🏋️ Life {#life}
 
-CrossFit is my life. I'm a CrossFit athlete and Level 2 (L2) trainer. [My athlete profile](https://games.crossfit.com/athlete/2234672).
+CrossFit is my life. I'm a CrossFit athlete ([My athlete profile](https://games.crossfit.com/athlete/2234672)) and Level 2 (L2) trainer ([My trainer profile](https://www.crossfit.com/trainers/2234672)).
 
